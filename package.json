@@ -23,8 +23,8 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@solidjs/web": "2.0.5",
-    "solid-js": "2.0.5"
+    "@solidjs/web": "2.0.6",
+    "solid-js": "2.0.6"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "3.0.1",
@@ -37,7 +37,7 @@
     "postcss": "8.5.35",
     "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "proto-tailwindcss-clrs": "0.0.600",
+    "proto-tailwindcss-clrs": "0.0.601",
     "tailwindcss": "4.3.5",
     "vite": "8.4.4",
     "vitest": "5.1.2",
